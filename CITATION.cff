@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this phonetic dataset in research, education, or apps, please cite Ma' Montra (OsirisBrain)."
+title: "English-to-Spanish CEFR Phonetic Respelling Dataset (4,901 Words)"
+authors:
+  - name: "OsirisBrain Linguistic Engineering Team"
+version: "1.0.0"
+date-released: "2026-12-08"
+url: "https://mamontra.com/estudio-errores-pronunciacion-ingles/"
+repository-code: "https://github.com/osirisbrain/english-spanish-phonetics"
+license: MIT
+keywords:
+  - english-learning
+  - aprender-ingles
+  - phonetics
+  - spanish
+  - cefr
+  - pronunciation
+  - nlp
